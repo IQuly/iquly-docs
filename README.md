@@ -1,14 +1,27 @@
 # IQuly Docs
 
-> **Status:** Public documentation site is being prepared.
+> **Status:** Coming soon — public documentation is being prepared.
 
-This repository will host author-facing guides:
+Author-facing guides and reference for IQuly agent packages and the CLI.
 
-- Package structure and manifest reference
+## What will live here
+
+- Package structure and `manifest.json` reference
 - Tool capabilities and limits
-- CLI usage
-- Store and publishing
+- CLI usage (`login`, `init`, `deploy`, `chat`)
+- Store and publishing workflows
 
-Implementation detail for the IQuly platform (control plane, runtime connector) stays in the private [`iquly-platform`](https://github.com/IQuly/iquly-platform) repository.
+Platform implementation (control plane, runtime connector, hosting) is operated by IQuly and is not required reading for package authors.
 
-**Not ready for external use yet.**
+## Related repositories
+
+| Repository | Role | Status |
+|------------|------|--------|
+| [iquly-agent-blueprint](https://github.com/IQuly/iquly-agent-blueprint) | Package template | Coming soon |
+| [iquly-cli](https://github.com/IQuly/iquly-cli) | CLI | Coming soon |
+| **iquly-docs** | This repo — documentation | Coming soon |
+| [iquly-agent-examples](https://github.com/IQuly/iquly-agent-examples) | Example packages | Coming soon |
+
+Organization overview: [IQuly on GitHub](https://github.com/IQuly).
+
+**Not ready for external use yet.** Watch this repository for the first public release.
